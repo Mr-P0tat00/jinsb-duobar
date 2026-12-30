@@ -1,0 +1,18 @@
+{
+ "name": "Jackie's Repo",
+ "description": "Custom tweaks for iPhone 16",
+ "packages": [
+  {
+   "id": "com.34306.duobar",
+   "name": "DuoBar",
+   "version": "1.0",
+   "author": "34306",
+   "description": "iPhone Duo 3-in-1 circular battery, Wi-Fi, and cellular indicator.",
+   "section": "Status Bar",
+   "only": "bar",
+   "file": "packages/com.34306.duobar-1.0.json",
+   "sha256": "85f311b49fcfb8835735f33965d84fc0f197acd3a67ea3793c21b37897092cb9"
+  }
+ ],
+ "icon": "icon.png"
+}
