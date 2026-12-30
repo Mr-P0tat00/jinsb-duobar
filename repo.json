@@ -11,7 +11,7 @@
    "section": "Status Bar",
    "only": "bar",
    "file": "packages/com.34306.duobar-1.0.json",
-   "sha256": "85f311b49fcfb8835735f33965d84fc0f197acd3a67ea3793c21b37897092cb9"
+   "sha256": "390af6f043c8ca0437e6c3203961f3369c85de76b42a21d0eb23b991385ad898"
   }
  ],
  "icon": "icon.png"
