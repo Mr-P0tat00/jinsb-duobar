@@ -5,13 +5,13 @@
   {
    "id": "com.34306.duobar",
    "name": "DuoBar",
-   "version": "1.4",
+   "version": "1.5",
    "author": "34306",
    "description": "iPhone Duo 3-in-1 circular battery, Wi-Fi, and cellular indicator.",
    "section": "Status Bar",
    "only": "bar",
-   "file": "packages/com.34306.duobar-1.4.json",
-   "sha256": "bad6c2d35e834b5f78d061e8f332fa1ce79b7a32d9b75984a04346a6049dd007"
+   "file": "packages/com.34306.duobar-1.5.json",
+   "sha256": "b7fd360552e09922c37bd519c735520921631129099a4c603779c54817c299f7"
   }
  ],
  "icon": "icon.png"
