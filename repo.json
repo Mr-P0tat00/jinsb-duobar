@@ -12,6 +12,16 @@
    "only": "bar",
    "file": "packages/com.34306.duobar-2.0-beta.1.json",
    "sha256": "36db4607b74024794f3f0c89e3802c28971020fb76d8683914da83ad934e1e10"
+  },
+  {
+   "id": "com.mrp0tat00.timemover",
+   "name": "TimeMover",
+   "version": "1.0",
+   "author": "Mr-P0tat00",
+   "description": "Move, scale, and adjust the Lock Screen clock anywhere on the screen.",
+   "section": "Lock Screen",
+   "file": "packages/com.mrp0tat00.timemover-1.0.json",
+   "sha256": "587b4b2f951964914eadddc462203e925ae29f2ccbfd43195f1690ad7ec7cc25"
   }
  ],
  "icon": "icon.png"
