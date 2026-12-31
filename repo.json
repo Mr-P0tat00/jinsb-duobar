@@ -5,13 +5,13 @@
   {
    "id": "com.mrp0tat00.cask3",
    "name": "Cask 3 (X)",
-   "version": "1.1",
+   "version": "1.2",
    "author": "Mr-P0tat00",
-   "description": "Animated table and timeline scrolling transitions in X (Slide, Fade, Bounce, Scale, Flip).",
+   "description": "Butter-smooth 120Hz native Core Animation scrolling transitions in X (Slide, Fade, Bounce, Scale, Flip).",
    "section": "Apps",
    "app": "com.atebits.Tweetie2",
-   "file": "packages/com.mrp0tat00.cask3-1.1.json",
-   "sha256": "5339300812f6ebf98d6382ca318f222d0e730f414250369f86c0e5b2a5c62677"
+   "file": "packages/com.mrp0tat00.cask3-1.2.json",
+   "sha256": "c3034017b099d2155bb3fb43052e3ccf9ddd81820316efd4115984f08af4cc52"
   },
   {
    "id": "com.34306.duobar",
