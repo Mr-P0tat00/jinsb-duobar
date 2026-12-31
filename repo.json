@@ -126,12 +126,12 @@
   {
    "id": "com.mrp0tat00.dynamicstage",
    "name": "Dynamic Stage",
-   "version": "1.4.1",
+   "version": "1.4.2",
    "author": "Mr-P0tat00 (after tomt000)",
    "description": "iPadOS Stage Manager & Split View organizer for MilkyWay windows (requires MilkyWay enabled in Tweaks).",
    "section": "Multitasking",
-   "file": "packages/com.mrp0tat00.dynamicstage-1.4.1.json",
-   "sha256": "02d21263d02cf607f5f62b5ab5bb6ed16f53a57ff7c1ca2c1d0e6eb2d820a29c"
+   "file": "packages/com.mrp0tat00.dynamicstage-1.4.2.json",
+   "sha256": "b3130349b9a5af2dd25f93524334eea791253cb316778d75c0d6c349857c2857"
   },
   {
    "id": "com.mrp0tat00.gravitylite",
