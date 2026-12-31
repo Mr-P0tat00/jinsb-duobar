@@ -1,0 +1,40 @@
+{
+ "id": "com.mrp0tat00.cask3",
+ "name": "Cask 3 (Settings)",
+ "version": "1.0",
+ "author": "Mr-P0tat00",
+ "description": "Animated table scrolling transitions in Settings (Slide, Fade, Bounce, Scale, Flip).",
+ "section": "Apps",
+ "app": "com.apple.Preferences",
+ "prefs": [
+  {
+   "key": "style",
+   "title": "Animation Style",
+   "kind": "choice",
+   "default": "Slide",
+   "options": [
+    "Slide",
+    "Fade",
+    "Bounce",
+    "Scale",
+    "Flip"
+   ]
+  },
+  {
+   "key": "duration",
+   "title": "Animation Duration (ms)",
+   "kind": "slider",
+   "default": 350,
+   "min": 100,
+   "max": 800,
+   "step": 50
+  },
+  {
+   "key": "onlyScrolling",
+   "title": "Animate Only While Scrolling",
+   "kind": "switch",
+   "default": true
+  }
+ ],
+ "script": "const UIView = cls(\"UIView\");\nlet enabled = true;\n\nfunction animateCell(tableView, cell) {\n  if (!enabled || !cell) return;\n  try {\n    const onlyScroll = pref(\"onlyScrolling\") !== false;\n    if (onlyScroll && tableView) {\n      const dragging = tableView.isDragging();\n      const decel = tableView.isDecelerating();\n      if (!dragging && !decel) return;\n    }\n\n    const style = pref(\"style\") || \"Slide\";\n    const dur = (Number(pref(\"duration\")) || 350) / 1000.0;\n    const layer = cell.layer();\n    if (!layer) return;\n\n    const b = cell.bounds();\n    const w = b[2] || 350;\n\n    if (style === \"Fade\") {\n      cell.setAlpha_(0.0);\n    } else if (style === \"Slide\") {\n      cell.setAlpha_(0.2);\n      layer.setValue_forKeyPath_(w * 0.45, \"transform.translation.x\");\n    } else if (style === \"Bounce\") {\n      cell.setAlpha_(0.3);\n      layer.setValue_forKeyPath_(45, \"transform.translation.y\");\n      layer.setValue_forKeyPath_(0.92, \"transform.scale\");\n    } else if (style === \"Scale\") {\n      cell.setAlpha_(0.15);\n      layer.setValue_forKeyPath_(0.78, \"transform.scale\");\n    } else if (style === \"Flip\") {\n      cell.setAlpha_(0.2);\n      layer.setValue_forKeyPath_(1.2, \"transform.rotation.x\");\n    }\n\n    UIView.animateWithDuration_delay_options_animations_completion_(\n      dur,\n      0.0,\n      2, // UIViewAnimationOptionCurveEaseOut\n      null,\n      null\n    );\n\n    // Smoothly step back over frames without needing Objective-C blocks\n    const steps = Math.max(4, Math.round(dur * 60));\n    let step = 0;\n    const stop = every(1 / 60, () => {\n      step++;\n      const t = Math.min(1.0, step / steps);\n      // Cubic ease-out\n      const ease = 1.0 - Math.pow(1.0 - t, 3);\n      try {\n        cell.setAlpha_(ease);\n        if (style === \"Slide\") {\n          layer.setValue_forKeyPath_(w * 0.45 * (1.0 - ease), \"transform.translation.x\");\n        } else if (style === \"Bounce\") {\n          const bounce = t < 0.7 ? (1.0 - (t / 0.7)) * 45 : Math.sin((t - 0.7) / 0.3 * Math.PI) * -6;\n          layer.setValue_forKeyPath_(bounce, \"transform.translation.y\");\n          layer.setValue_forKeyPath_(0.92 + 0.08 * ease, \"transform.scale\");\n        } else if (style === \"Scale\") {\n          layer.setValue_forKeyPath_(0.78 + 0.22 * ease, \"transform.scale\");\n        } else if (style === \"Flip\") {\n          layer.setValue_forKeyPath_(1.2 * (1.0 - ease), \"transform.rotation.x\");\n        }\n      } catch (e) {\n        stop();\n        return;\n      }\n      if (t >= 1.0) stop();\n    });\n  } catch (e) {}\n}\n\nhook(\"UITableView\", \"_configureCellForDisplay:forIndexPath:\", (self, orig, cell, indexPath) => {\n  orig();\n  animateCell(self, cell);\n});\n\nonSwitch(on => { enabled = on; });\n"
+}
