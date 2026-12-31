@@ -4,14 +4,14 @@
  "packages": [
   {
    "id": "com.mrp0tat00.cask3",
-   "name": "Cask 3 (Settings)",
-   "version": "1.0",
+   "name": "Cask 3 (X)",
+   "version": "1.1",
    "author": "Mr-P0tat00",
-   "description": "Animated table scrolling transitions in Settings (Slide, Fade, Bounce, Scale, Flip).",
+   "description": "Animated table and timeline scrolling transitions in X (Slide, Fade, Bounce, Scale, Flip).",
    "section": "Apps",
-   "app": "com.apple.Preferences",
-   "file": "packages/com.mrp0tat00.cask3-1.0.json",
-   "sha256": "4a21d2997620c8084d9d8fa7b96c131074bdc89a7a03421042bbc854dbc418e7"
+   "app": "com.atebits.Tweetie2",
+   "file": "packages/com.mrp0tat00.cask3-1.1.json",
+   "sha256": "5339300812f6ebf98d6382ca318f222d0e730f414250369f86c0e5b2a5c62677"
   },
   {
    "id": "com.34306.duobar",
