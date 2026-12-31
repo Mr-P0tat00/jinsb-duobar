@@ -126,12 +126,12 @@
   {
    "id": "com.mrp0tat00.dynamicstage",
    "name": "Dynamic Stage",
-   "version": "1.1",
+   "version": "1.2",
    "author": "Mr-P0tat00 (after tomt000)",
    "description": "iPadOS-style Stage Manager and Split View multitasking for iPhone.",
    "section": "Multitasking",
-   "file": "packages/com.mrp0tat00.dynamicstage-1.1.json",
-   "sha256": "0d7400313a104020523e1ded59647c7f6d0539706a4a509b4cf5b895c68db111"
+   "file": "packages/com.mrp0tat00.dynamicstage-1.2.json",
+   "sha256": "cfe294f87ad6bf28e3902a98a5df26d2dca30366bd17f3efac3e2632431ea289"
   },
   {
    "id": "com.mrp0tat00.gravitylite",
