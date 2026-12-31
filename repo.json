@@ -134,6 +134,16 @@
    "sha256": "be0315a7c9f22b7e49004d8d0d4cee7c8ccdf6573d98991645f4d4527561ef6a"
   },
   {
+   "id": "com.mrp0tat00.iconradius",
+   "name": "IconRadius",
+   "version": "1.0",
+   "author": "Mr-P0tat00",
+   "description": "Custom Home Screen icon corner radius (full circles, sharp squares, or custom squircles) with optional icon borders.",
+   "section": "Home Screen",
+   "file": "packages/com.mrp0tat00.iconradius-1.0.json",
+   "sha256": "ba22a3f08606b9548cfeeb89e6eb8088d4489d0db43ac7ddad6046fa9c5839b9"
+  },
+  {
    "id": "com.mrp0tat00.timemover",
    "name": "TimeMover",
    "version": "1.0",
