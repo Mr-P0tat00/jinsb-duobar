@@ -126,12 +126,12 @@
   {
    "id": "com.mrp0tat00.gravitylite",
    "name": "Gravity Lite",
-   "version": "1.0",
+   "version": "1.1",
    "author": "Mr-P0tat00",
-   "description": "Makes the Home Screen icons fall and bounce with a physics animator. Port of Julio Verne's Gravity.",
+   "description": "Makes the Home Screen icons fall, bounce and slide as you tilt the phone. Port of Julio Verne's Gravity.",
    "section": "Home Screen",
-   "file": "packages/com.mrp0tat00.gravitylite-1.0.json",
-   "sha256": "cd7f329db7c817fe6a2ff37953be7deb4741af0158306e9c62182060d6313cfc"
+   "file": "packages/com.mrp0tat00.gravitylite-1.1.json",
+   "sha256": "be0315a7c9f22b7e49004d8d0d4cee7c8ccdf6573d98991645f4d4527561ef6a"
   },
   {
    "id": "com.mrp0tat00.timemover",
