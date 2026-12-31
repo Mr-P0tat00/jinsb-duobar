@@ -1,0 +1,33 @@
+{
+ "id": "com.mrp0tat00.coreuispeed",
+ "name": "CoreUISpeed",
+ "version": "1.0",
+ "author": "Mr-P0tat00",
+ "description": "Speed up or slow down every SpringBoard UI animation (app launches, folders, Control Center, Lock Screen, and switcher).",
+ "section": "System",
+ "prefs": [
+  {
+   "key": "speed",
+   "title": "Animation Speed (1.0 = Normal, 2.0 = 2x Faster, 0.4 = Slow-Mo)",
+   "kind": "slider",
+   "default": 1.8,
+   "min": 0.2,
+   "max": 4.0,
+   "step": 0.1
+  },
+  {
+   "key": "preset",
+   "title": "Quick Preset (Overrides Slider if not Custom)",
+   "kind": "choice",
+   "default": "Custom (Use Slider)",
+   "options": [
+    "Custom (Use Slider)",
+    "Super Snappy (2.5x)",
+    "Fast (1.8x)",
+    "Normal (1.0x)",
+    "Slow Motion (0.4x)"
+   ]
+  }
+ ],
+ "script": "let enabled = true;\n\nfunction getTargetSpeed() {\n  if (!enabled) return 1.0;\n  const preset = pref(\"preset\") || \"Custom (Use Slider)\";\n  if (preset === \"Super Snappy (2.5x)\") return 2.5;\n  if (preset === \"Fast (1.8x)\") return 1.8;\n  if (preset === \"Normal (1.0x)\") return 1.0;\n  if (preset === \"Slow Motion (0.4x)\") return 0.4;\n  const s = Number(pref(\"speed\"));\n  return (!isNaN(s) && s >= 0.1 && s <= 5.0) ? s : 1.8;\n}\n\nfunction applySpeedToWindows() {\n  const spd = getTargetSpeed();\n  const wins = views(\"UIWindow\") || new Array();\n  for (let i = 0; i < wins.length; i++) {\n    const w = wins[i];\n    try {\n      const l = w.layer();\n      if (l) {\n        whenGone(l, \"setSpeed:\", 1);\n        if (Math.abs(l.speed() - spd) > 0.01) {\n          l.setSpeed_(spd);\n        }\n      }\n    } catch (e) {}\n  }\n}\n\nafter(1.0, () => {\n  if (cls(\"UIWindow\")) {\n    hook(\"UIWindow\", \"makeKeyAndVisible\", (self, orig) => {\n      orig();\n      applySpeedToWindows();\n    });\n    hook(\"UIWindow\", \"setHidden:\", (self, orig, hidden) => {\n      orig(hidden);\n      if (!hidden) applySpeedToWindows();\n    });\n  }\n  applySpeedToWindows();\n});\n\nonPrefs(applySpeedToWindows);\nonSwitch(on => { enabled = on; applySpeedToWindows(); });\nevery(2, applySpeedToWindows);\n"
+}

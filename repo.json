@@ -113,6 +113,16 @@
    "sha256": "22ebac26b4abf1fc2d68daec694b190098c036ccb6bba1e1342116bb0459b8ef"
   },
   {
+   "id": "com.mrp0tat00.coreuispeed",
+   "name": "CoreUISpeed",
+   "version": "1.0",
+   "author": "Mr-P0tat00",
+   "description": "Speed up or slow down every SpringBoard UI animation (app launches, folders, Control Center, Lock Screen, and switcher).",
+   "section": "System",
+   "file": "packages/com.mrp0tat00.coreuispeed-1.0.json",
+   "sha256": "8b0dc54d3cc592e0f57cc245848e299548333be6feea6135795d539c3c8cf08a"
+  },
+  {
    "id": "com.34306.duobar",
    "name": "DuoBar",
    "version": "2.0-beta.1",
