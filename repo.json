@@ -124,16 +124,6 @@
    "sha256": "36db4607b74024794f3f0c89e3802c28971020fb76d8683914da83ad934e1e10"
   },
   {
-   "id": "com.mrp0tat00.dynamicstage2",
-   "name": "Dynamic Stage 2",
-   "version": "1.0",
-   "author": "Mr-P0tat00",
-   "description": "Floating Dynamic Island app switcher pill and live draggable multi-tasking app windows.",
-   "section": "Multitasking",
-   "file": "packages/com.mrp0tat00.dynamicstage2-1.0.json",
-   "sha256": "20fc35aeb24f54be6127cdb4d5f8ceb3117a221e5dd617bea7b35b2dd5ce8463"
-  },
-  {
    "id": "com.mrp0tat00.gravitylite",
    "name": "Gravity Lite",
    "version": "1.1",
