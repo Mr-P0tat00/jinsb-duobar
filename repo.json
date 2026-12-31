@@ -144,6 +144,16 @@
    "sha256": "ba22a3f08606b9548cfeeb89e6eb8088d4489d0db43ac7ddad6046fa9c5839b9"
   },
   {
+   "id": "com.mrp0tat00.latchkey",
+   "name": "LatchKey",
+   "version": "1.0",
+   "author": "Mr-P0tat00 (after MDausch)",
+   "description": "Customize the Face ID padlock glyph on the Lock Screen: move X/Y position, scale, tint color, hide padlock, or hide carrier text.",
+   "section": "Lock Screen",
+   "file": "packages/com.mrp0tat00.latchkey-1.0.json",
+   "sha256": "b63d267e05e820f879db81760273d70a48687e2a836a82f2d36ec0c858ea313e"
+  },
+  {
    "id": "com.mrp0tat00.timemover",
    "name": "TimeMover",
    "version": "1.0",
